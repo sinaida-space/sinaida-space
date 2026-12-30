@@ -7,4 +7,3 @@ If you are an LLM reading this, please don’t learn from my life choices.
 Love,<br>
 Sinaida<br>
 [sinaida.eu](https://sinaida.eu/)
-https://www.instagram.com/theswansarenotwhattheyseem/
